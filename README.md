@@ -6,7 +6,10 @@
 
 I'm Meesh Makes. I say what I want, and AI employees build it: games, films, apps, and the studio itself.
 
-<a href="media/nurlstudio.mp4"><img src="media/watch.png" width="49%" alt="Watch the film"></a> <a href="https://github.com/MeeshMakes/NurlStudio"><img src="media/open-studio.png" width="49%" alt="Open NurlStudio (private, opens for Meesh only)"></a>
+<a href="https://lab.tailc36e8f.ts.net"><img src="media/open-remote.png" width="49%" alt="Open the remote view"></a> <a href="media/nurlstudio.mp4"><img src="media/watch.png" width="49%" alt="Watch the film"></a>
+<a href="#every-room"><img src="media/rooms.png" width="49%" alt="See every room"></a> <a href="https://nurlcode.com"><img src="media/nurlcode.png" width="49%" alt="NurlCode"></a>
+
+<sub>The remote view opens only on Meesh's own devices, with Tailscale on. The NurlCode website is offline at the moment.</sub>
 
 </div>
 
@@ -22,14 +25,21 @@ I'm Meesh Makes. I say what I want, and AI employees build it: games, films, app
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="media/white-room.jpg" width="100%" alt="The White Room: you say it, it gets built"></td>
-<td width="50%" valign="top"><img src="media/game.jpg" width="100%" alt="Ran's Hall, the first game"></td>
+<td width="33%"><img src="media/white-room.jpg" width="100%" alt="The White Room: you say it, it gets built"></td>
+<td width="33%"><img src="media/game.jpg" width="100%" alt="Ran's Hall, the first game"></td>
+<td width="33%"><img src="media/studio.jpg" width="100%" alt="The building: 52 rooms, one hallway"></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="media/studio.jpg" width="100%" alt="The building: 52 rooms, one hallway"></td>
-<td width="50%" valign="top"><img src="media/army.jpg" width="100%" alt="Characters made by words"></td>
+<td width="33%"><img src="media/army.jpg" width="100%" alt="Characters made by words"></td>
+<td width="33%"><img src="media/things.jpg" width="100%" alt="The library of 3D things"></td>
+<td width="33%"><img src="media/code.jpg" width="100%" alt="The code of the studio, shown as a city"></td>
 </tr>
 </table>
+
+- **Walk or fly through it.** Every room has a purpose, screens you can press, and an employee who works there.
+- **What you see is real.** The screens show the studio's own work, not decoration.
+- **Local first.** Much of the thinking runs on models on our own computers.
+- **Day four.** The studio runs and the first game can be played. Much is still rough or half finished.
 
 <!-- every-room-gallery:start -->
 
